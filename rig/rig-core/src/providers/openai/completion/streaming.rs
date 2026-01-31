@@ -63,7 +63,7 @@ struct StreamingCompletionChunk {
     usage: Option<Usage>,
 }
 
-#[derive(Clone, Serialize, Deserialize)]
+#[derive(Clone, Serialize, Deserialize, Debug)]
 pub struct StreamingCompletionResponse {
     pub usage: Usage,
 }
